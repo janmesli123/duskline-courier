@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duskline Courier — a golden-hour mail flight</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #1c2440;
+    font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+    color: #fdf3df;
+    user-select: none; -webkit-user-select: none;
+  }
+  #stage { position: fixed; inset: 0; }
+  canvas { display: block; width: 100%; height: 100%; }
+  #vignette {
+    position: fixed; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse at 50% 42%, transparent 58%, rgba(16,12,34,.42) 100%);
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="sky"></canvas></div>
+<div id="vignette"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
